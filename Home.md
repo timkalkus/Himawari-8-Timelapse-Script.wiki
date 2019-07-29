@@ -10,7 +10,7 @@ This script will create/use a 'temp'-folder in the selected `filepath`-folder. A
 
 `filepath` by default the current working directory, but can also be set manually
 
-`resolution` defines in what resolution the footage is downloaded, for detailed infos see [[resolution|#Resolution]]. Valid values are 1, 2, 4, 8, 16 and 20
+`resolution` defines in what resolution the footage is downloaded, for detailed infos see [[resolution|https://github.com/g4me-time/Himawari-8-Timelapse-Script/wiki#resolution]]. Valid values are 1, 2, 4, 8, 16 and 20
 
 `year, month, day, hour, minutes` time and date of the first frame. The minutes need to be a multiple of 10 (e.g. 0, 10, 20, ...)
 
@@ -18,7 +18,7 @@ This script will create/use a 'temp'-folder in the selected `filepath`-folder. A
 
 `number` frame at which the script will start to download (default: 1). Usefull to continue/finish a partially downloaded animation.
 
-`start_tile_x, start_tile_y` tile-coordinates of upper left corner. See [[resolution|#Resolution]] for easier mapping
+`start_tile_x, start_tile_y` tile-coordinates of upper left corner. See [[resolution|https://github.com/g4me-time/Himawari-8-Timelapse-Script/wiki#resolution]] for easier mapping
 
 `number_of_tiles_x, number_of_tiles_y` width/height of selected area in tiles (1 tile = 550px). `start_tile_x+number_of_tiles_x` and `start_tile_y+number_of_tiles_y`have to be smaller than `resolution`
 
