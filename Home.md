@@ -26,5 +26,5 @@ This script will create/use a 'temp'-folder in the selected `filepath`-folder. A
 The `resolution`-variable descibes in how many tiles (550x550px) the with/height of the complete globe-picture will be divided.
 
 Use `resolution = 20` for highest details. To find the right tiles at the different resolutions use the reference chart below.
-[![100% comparison at different resolutions](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/resolution_100_percent_comparison.jpg)](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/resolution_100_percent_comparison.jpg)
-[![Reference for an easier selection of the wanted tiles](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/Grid_overview.jpg)](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/Grid_overview.jpg)
+[![100% comparison at different resolutions](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/resolution_100_percent_comparison.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/resolution_100_percent_comparison.jpg)
+[![Reference for an easier selection of the wanted tiles](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/Grid_overview.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/Grid_overview.jpg)
