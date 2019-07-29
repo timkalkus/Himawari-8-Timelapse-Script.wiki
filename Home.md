@@ -1,14 +1,14 @@
 
 # Himawari 8 Timelapse-Script
-This small script automates the download of himawari-footage to simplify the process of creating timelapses.
+This small script automates the download of himawari-footage to simplify the process of creating timelapses. [Here a small timelapse made with this script.](https://youtu.be/KSgMDgjM-KA)
 
 ## Warning
-This script will create/use a 'temp'-folder in the selected `filepath`-folder. Any *.png-files in this folder will be deleted.
+This script will create/use a 'temp'-folder in the selected `filepath`-folder. Any *.png-files in this folder will be deleted. Also the images in 'Result' may be overwritten.
 
 ## Variables
 `base_url` URL-template the script will download from.
 
-`filepath` by default the current working directory, but can also be set manually.
+`filepath` by default the current working directory, but can also be set manually. At this location two folders will be created: 'temp' and 'Result'. The stitched images will be put in 'Result'.
 
 `resolution` defines in what resolution the footage is downloaded, for detailed infos see [[resolution|https://github.com/g4me-time/Himawari-8-Timelapse-Script/wiki#resolution]]. Valid values are 1, 2, 4, 8, 16 and 20.
 
