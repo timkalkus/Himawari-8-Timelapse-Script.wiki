@@ -1,5 +1,5 @@
 # Himawari Downloader GUI
-This is a simple graphical user interface to simplify the selection and downloading process.
+This is a simple graphical user interface to simplify the selection and downloading process. [Here a small demonstration](https://youtu.be/YZtXJLFaqo0), what can be made using this tool.
 ## Usage
 First select you wanted date and time. To preview the selected point in time click 'Update Image'. The dropdown menu below the date is for selecting the number of tiles. This directly influences the resolution of the final images, see [[resolution|https://github.com/g4me-time/Himawari-8-Timelapse-Script/wiki#resolution]] for more details.
 
