@@ -1,3 +1,13 @@
+# Himawari Downloader GUI
+This is a simple graphical user interface to simplify the selection and downloading process.
+## Usage
+First select you wanted date and time. To preview the selected point in time click 'Update Image'. The dropdown menu below the date is for selecting the number of tiles. This directly influences the resolution of the final images, see [[resolution|https://github.com/g4me-time/Himawari-8-Timelapse-Script/wiki#resolution]] for more details.
+
+To select the right area simply draw a rectangle over the image. The resulting resolution can be seen in the top right corner.
+
+Before pressing 'Download' make sure, that the wanted amount of frames (24h = 144 frames) is written in the text box. In the case you want to start the download not at the first frame (e.g. to continue an earlier download) select your startframe (default: 1).
+![](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/media/Screenshot_HimawariGUI.png?raw=true)
+
 
 # Himawari 8 Timelapse-Script
 This small script automates the download of himawari-footage to simplify the process of creating timelapses. [Here a small timelapse made with this script.](https://youtu.be/KSgMDgjM-KA)
@@ -26,5 +36,5 @@ This script will create/use a 'temp'-folder in the selected `filepath`-folder. A
 The `resolution`-variable descibes in how many tiles (550x550px) the with/height of the complete globe-picture will be divided.
 
 Use `resolution = 20` for highest details. To find the right tiles at the different resolutions use the reference chart below.
-[![100% comparison at different resolutions](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/resolution_100_percent_comparison.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/resolution_100_percent_comparison.jpg)
-[![Reference for an easier selection of the wanted tiles](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/Grid_overview.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/Grid_overview.jpg)
+[![100% comparison at different resolutions](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/media/resolution_100_percent_comparison.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/media/resolution_100_percent_comparison.jpg)
+[![Reference for an easier selection of the wanted tiles](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/media/Grid_overview.jpg)](https://raw.githubusercontent.com/g4me-time/Himawari-8-Timelapse-Script/master/media/Grid_overview.jpg)
