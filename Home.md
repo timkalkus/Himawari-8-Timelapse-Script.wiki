@@ -6,6 +6,7 @@ First select you wanted date, time and color-band (default: RGB). To preview the
 To select the right area simply draw a rectangle over the image. The resulting resolution can be seen in the top right corner.
 
 Before pressing 'Download' make sure, that the desired timesteps between two frames and the amount of frames (24h with 10m timestep = 144 frames) is set. In the case you want to start the download not at the first frame (e.g. to continue an earlier download) select your startframe (default: 1).
+
 ![](https://github.com/g4me-time/Himawari-8-Timelapse-Script/blob/master/media/Screenshot_HimawariGUI.png?raw=true)
 
 
